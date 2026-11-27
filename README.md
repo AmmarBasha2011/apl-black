@@ -355,4 +355,6 @@ pip install black black.brackets black.cache black.comments black.concurrency bl
 
 ## الرخصة
 
-PSF-2.0. المكتبة دي مكتوبة لـ APL، وAPL نفسها مبنية على Python ومرخّصة بنفس رخصة Python.
+كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
+
+المكتبة بتستدعي black، black.brackets، black.cache، black.comments، black.concurrency، black.const، black.debug، black.files، black.handle_ipynb_magics، black.linegen، black.lines، black.mode، black.nodes، black.numerics، black.output، black.parsing، black.ranges، black.report، black.rusty، black.schema، black.strings، black.trans، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
