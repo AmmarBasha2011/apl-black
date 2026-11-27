@@ -1,0 +1,39 @@
+{
+  "name": "black",
+  "version": "1.0.0",
+  "title": "مكتبة black للغة APL",
+  "description": "كلمات عربية للغة APL تلف black, black.brackets, black.cache, black.comments, black.concurrency, black.const, black.debug, black.files, black.handle_ipynb_magics, black.linegen, black.lines, black.mode, black.nodes, black.numerics, black.output, black.parsing, black.ranges, black.report, black.rusty, black.schema, black.strings, black.trans.",
+  "entry": "black_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "black",
+    "black.brackets",
+    "black.cache",
+    "black.comments",
+    "black.concurrency",
+    "black.const",
+    "black.debug",
+    "black.files",
+    "black.handle_ipynb_magics",
+    "black.linegen",
+    "black.lines",
+    "black.mode",
+    "black.nodes",
+    "black.numerics",
+    "black.output",
+    "black.parsing",
+    "black.ranges",
+    "black.report",
+    "black.rusty",
+    "black.schema",
+    "black.strings",
+    "black.trans"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "black"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-black"
+}
