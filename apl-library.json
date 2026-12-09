@@ -1,18 +1,19 @@
 {
-  "name": "black",
-  "version": "1.0.0",
-  "title": "مكتبة black للغة APL",
-  "description": "كلمات عربية للغة APL تلف black.",
-  "entry": "black_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "black"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "black"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-black"
+ "name": "black",
+ "version": "1.0.0",
+ "title": "مكتبة black للغة APL",
+ "description": "كلمات عربية للغة APL تلف black.",
+ "entry": "black_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "black"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "black"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-black",
+ "package": "black"
 }
