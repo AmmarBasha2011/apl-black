@@ -1,3 +1,5 @@
+Last updated: 2026-11-28
+
 # مكتبة black للغة APL
 
 كلمات عربية للغة APL تلف black.
